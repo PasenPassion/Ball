@@ -96,5 +96,11 @@ public class Transition : MonoBehaviour
         var level = SceneManager.GetActiveScene().buildIndex;
         GameOver(pos, false, level);
     }
-
+    public void NextLevel()
+    {
+        AudioManager.Instance.PlaySfx("click");
+        var pos = GameObject.FindGameObjectWithTag("Ball").transform.position;
+        var level = SceneManager.GetActiveScene().buildIndex;
+        GameOver(pos, false, level + 1);
+    }
 }
