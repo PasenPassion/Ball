@@ -11,6 +11,12 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/level1.unity
     guid: 3fc8acdd13e6c734bafef6554d6fdbcd
+  - enabled: 1
+    path: Assets/Scenes/level2.unity
+    guid: 270875021fab699439d74b185a64a7a7
+  - enabled: 1
+    path: Assets/Scenes/level3.unity
+    guid: 3e809e96e99db2c49a4180c91010c0ea
   m_configObjects:
     com.unity.adaptiveperformance.loader_settings: {fileID: 11400000, guid: 3f6c45bc01955cb4ba535f2e424e2ff7, type: 2}
     com.unity.adaptiveperformance.samsung.android.provider_settings: {fileID: 11400000, guid: f2d052a7ccd0ff0459083dbb29677b6c, type: 2}

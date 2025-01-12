@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 2083097111765765679}
   - component: {fileID: 7336098183888435387}
   - component: {fileID: 5301248715548618549}
+  - component: {fileID: 1812349602808317655}
   m_Layer: 8
   m_Name: spikes
   m_TagString: Tile
@@ -114,7 +115,7 @@ PolygonCollider2D:
   m_CallbackLayers:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_UsedByEffector: 0
   m_UsedByComposite: 0
   m_Offset: {x: 0, y: 0}
@@ -151,3 +152,17 @@ PolygonCollider2D:
       - {x: 0.35, y: -0.26}
       - {x: 0.32999998, y: -0.17999999}
   m_UseDelaunayMesh: 0
+--- !u!114 &1812349602808317655
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 222545469891497650}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d29069eecf7e7c54080e7bc49679384e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  index: 3
+  rankSystem: {fileID: 0}

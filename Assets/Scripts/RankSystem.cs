@@ -14,6 +14,7 @@ public class RankSystem : MonoBehaviour
     public int collectAllNum;
     public Transform collectRoot;
     public Transform bounderRoot;
+    public Transform spikeRoot;
 
     public Transform EndPoint;
 
@@ -38,6 +39,10 @@ public class RankSystem : MonoBehaviour
             child.GetComponent<Triggers>().rankSystem = this;
         }
         foreach (Transform child in bounderRoot)
+        {
+            child.GetComponent<Triggers>().rankSystem = this;
+        }
+        foreach (Transform child in spikeRoot)
         {
             child.GetComponent<Triggers>().rankSystem = this;
         }
