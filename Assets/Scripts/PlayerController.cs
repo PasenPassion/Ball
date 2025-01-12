@@ -12,7 +12,7 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private float maxForceMagnitude = 22f;
     [SerializeField] private float minAnimationSpeed = 1f;
     [SerializeField] private float maxAnimationSpeed = 2f;
-    public float distance;
+
     private Collider2D ButtonCollider;
     LayerMask mask;
     bool isOpen;
@@ -27,7 +27,8 @@ public class PlayerController : MonoBehaviour
         ZhuanAnimator.speed = minAnimationSpeed;
 
         ButtonCollider = transform.Find("Button").GetComponent<Collider2D>();
-        mask = ~LayerMask.GetMask("Fan");
+        //mask = ~LayerMask.GetMask("Fan");
+        mask = LayerMask.GetMask("Ball", "Tile");
     }
     Vector2 Rotate(Vector2 point)
     {
@@ -52,28 +53,32 @@ public class PlayerController : MonoBehaviour
     }
     void Test()
     {
-        Vector2 Direction1 = this.transform.position - Ball.transform.position;
+        Vector2 CDir = new Vector2(0, GetComponent<Collider2D>().bounds.size.y / 2);
         Vector2 CToLDir = -new Vector2(GetComponent<Collider2D>().bounds.size.x / 2, 0);
         Vector2 CToRDir = new Vector2(GetComponent<Collider2D>().bounds.size.x / 2, 0);
         Vector2 newCToLDir = Rotate(CToLDir);
         Vector2 newCToRDir = Rotate(CToRDir);
+        Vector2 newCDir = Rotate(CDir);
+        Vector3 Centerpos = new Vector2(transform.position.x, transform.position.y) + newCDir;
         Vector3 LeftFinalPos = new Vector2(transform.position.x, transform.position.y) + newCToLDir;
         LeftFinalPos.y += a;
         Vector3 RightFinalPos = new Vector2(transform.position.x, transform.position.y) + newCToRDir;
         RightFinalPos.y += a;
-        RaycastHit2D hit1 = Physics2D.Raycast(transform.position, Direction1, distance, mask);
+        Vector2 Direction1 = Ball.transform.position - Centerpos;
+        RaycastHit2D hit1 = Physics2D.Raycast(Centerpos, Direction1, 20, mask);
         Vector2 Direction2 = Ball.transform.position - LeftFinalPos;
         Vector2 Direction3 = Ball.transform.position - RightFinalPos;
-        RaycastHit2D hit2 = Physics2D.Raycast(LeftFinalPos, Direction2, distance, mask);
-        RaycastHit2D hit3 = Physics2D.Raycast(RightFinalPos, Direction3, distance, mask);
+        RaycastHit2D hit2 = Physics2D.Raycast(LeftFinalPos, Direction2, 20, mask);
+        RaycastHit2D hit3 = Physics2D.Raycast(RightFinalPos, Direction3, 20, mask);
         List<RaycastHit2D> hit2Ds = new List<RaycastHit2D> { hit1, hit2, hit3 };
-        //Debug.Log("newCToLDir " + newCToLDir + "newCToRDir " + newCToRDir);
-        //Debug.Log(this.name + " LeftPos" + LeftFinalPos + " RightPos" + RightFinalPos);
-        //Debug.Log("Direction2 " + Direction2 + "Direction3 " + Direction3);
+        Debug.Log("newCToLDir " + newCToLDir + "newCToRDir " + newCToRDir);
+        Debug.Log(this.name + " LeftPos" + LeftFinalPos + " RightPos" + RightFinalPos);
+        Debug.Log("Direction2 " + Direction2 + "Direction3 " + Direction3);
         bool hitTile = false;
 
         foreach (RaycastHit2D hit in hit2Ds)
         {
+            int index = hit2Ds.IndexOf(hit);
             if (hit.collider != null)
             {
                 if (hit.collider.gameObject.CompareTag("Tile"))
@@ -81,6 +86,7 @@ public class PlayerController : MonoBehaviour
                     hitTile = true;
 
                 }
+                Debug.Log($"射线 {index} 碰撞到: {hit.collider.gameObject.name}");
             }
 
         }
@@ -168,7 +174,7 @@ public class PlayerController : MonoBehaviour
 
                     ZhuanAnimator.speed = MapForceToSpeed(areaEffector2D.forceMagnitude);
 
-                    //Debug.Log("当前力大小: " + areaEffector2D.forceMagnitude + ", 当前动画速度: " + ZhuanAnimator.speed);
+                    Debug.Log("当前力大小: " + areaEffector2D.forceMagnitude + ", 当前动画速度: " + ZhuanAnimator.speed);
                 }
             }
         }

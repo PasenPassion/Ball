@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 2083097111765765679}
   - component: {fileID: 7336098183888435387}
   - component: {fileID: 5301248715548618549}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: spikes
   m_TagString: Tile
   m_Icon: {fileID: 0}

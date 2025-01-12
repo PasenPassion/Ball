@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 3128132760564479788}
   - component: {fileID: 2333870501601036045}
   - component: {fileID: 8527831889483834459}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Destination
   m_TagString: Tile
   m_Icon: {fileID: 0}

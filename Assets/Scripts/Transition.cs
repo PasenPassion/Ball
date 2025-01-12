@@ -71,7 +71,6 @@ public class Transition : MonoBehaviour
     {
         transform.position = position;
         transform.GetComponent<Animator>().SetTrigger("isStart");
-        Debug.Log("Start");
         var sequence = DOTween.Sequence();
         sequence.AppendInterval(1.6f);
         sequence.OnComplete(() =>

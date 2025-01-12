@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 5792756452889157907}
   - component: {fileID: 2850887487906135440}
   - component: {fileID: 3766340597504767061}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: tundraLeft
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -141,7 +141,7 @@ GameObject:
   - component: {fileID: 1205406953528648710}
   - component: {fileID: 1213434512505489639}
   - component: {fileID: 2950555354097180730}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: tundraMid
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -271,7 +271,7 @@ GameObject:
   - component: {fileID: 6237912627908074935}
   - component: {fileID: 509661415752636106}
   - component: {fileID: 5290897389265532986}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Tile
   m_TagString: Tile
   m_Icon: {fileID: 0}
@@ -411,7 +411,7 @@ GameObject:
   - component: {fileID: 5260267081683931453}
   - component: {fileID: 1024008866519039967}
   - component: {fileID: 3032408792997448560}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: tundraRight
   m_TagString: Untagged
   m_Icon: {fileID: 0}

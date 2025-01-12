@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 2622100946048888864}
   - component: {fileID: 3059373537823085385}
   - component: {fileID: 5035300105642026728}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: dontClickTile
   m_TagString: Tile
   m_Icon: {fileID: 0}

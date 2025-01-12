@@ -405,7 +405,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1041531162040171031, guid: 97ecc28ceb35b654a92e2dbd1eee1086, type: 3}
       propertyPath: minForceMagnitude
-      value: 30
+      value: 12
       objectReference: {fileID: 0}
     - target: {fileID: 1783302072581697170, guid: 97ecc28ceb35b654a92e2dbd1eee1086, type: 3}
       propertyPath: m_ForceAngle
