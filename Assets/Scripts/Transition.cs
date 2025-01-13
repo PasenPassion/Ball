@@ -9,6 +9,7 @@ public class Transition : MonoBehaviour
 {
     public bool isStartScene;
     GameObject ball;
+    public RankSystem rankSystem;
     // Start is called before the first frame update
     void Start()
     {
@@ -92,15 +93,21 @@ public class Transition : MonoBehaviour
     public void RePlay()
     {
         AudioManager.Instance.PlaySfx("click");
-        var pos = GameObject.FindGameObjectWithTag("Ball").transform.position;
+        var pos = ball.transform.position;
         var level = SceneManager.GetActiveScene().buildIndex;
         GameOver(pos, false, level);
     }
     public void NextLevel()
     {
         AudioManager.Instance.PlaySfx("click");
-        var pos = GameObject.FindGameObjectWithTag("Ball").transform.position;
+        var pos = ball.transform.position;
         var level = SceneManager.GetActiveScene().buildIndex;
-        GameOver(pos, false, level + 1);
+        if (rankSystem.isWin)
+        {
+            GameOver(pos, true, level);
+            Debug.Log("You Win");
+        }
+        else
+            GameOver(pos, false, level);
     }
 }

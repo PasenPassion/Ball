@@ -575,7 +575,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1783302072581697170, guid: 97ecc28ceb35b654a92e2dbd1eee1086, type: 3}
       propertyPath: m_ForceMagnitude
-      value: 10
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 7697739962474543801, guid: 97ecc28ceb35b654a92e2dbd1eee1086, type: 3}
       propertyPath: m_Name
@@ -1665,7 +1665,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1783302072581697170, guid: 97ecc28ceb35b654a92e2dbd1eee1086, type: 3}
       propertyPath: m_ForceMagnitude
-      value: 12
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 7697739962474543801, guid: 97ecc28ceb35b654a92e2dbd1eee1086, type: 3}
       propertyPath: m_Name
@@ -3170,14 +3170,6 @@ PrefabInstance:
       propertyPath: collectRoot
       value: 
       objectReference: {fileID: 1991948125}
-    - target: {fileID: 3614152030923448097, guid: bef8baed275b65f4398fc86f73dd60a4, type: 3}
-      propertyPath: isStartScene
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4486164651037115705, guid: bef8baed275b65f4398fc86f73dd60a4, type: 3}
-      propertyPath: m_AnchoredPosition.x
-      value: -11.310001
-      objectReference: {fileID: 0}
     - target: {fileID: 6653445667993707064, guid: bef8baed275b65f4398fc86f73dd60a4, type: 3}
       propertyPath: m_Name
       value: RankSystem
