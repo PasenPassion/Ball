@@ -502,9 +502,29 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1894932393}
     m_Modifications:
+    - target: {fileID: 47032127179226247, guid: 97ecc28ceb35b654a92e2dbd1eee1086, type: 3}
+      propertyPath: a
+      value: 0.22
+      objectReference: {fileID: 0}
+    - target: {fileID: 47032127179226247, guid: 97ecc28ceb35b654a92e2dbd1eee1086, type: 3}
+      propertyPath: b
+      value: 0.36
+      objectReference: {fileID: 0}
+    - target: {fileID: 47032127179226247, guid: 97ecc28ceb35b654a92e2dbd1eee1086, type: 3}
+      propertyPath: c
+      value: 0.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 47032127179226247, guid: 97ecc28ceb35b654a92e2dbd1eee1086, type: 3}
+      propertyPath: maxForceMagnitude
+      value: 18
+      objectReference: {fileID: 0}
     - target: {fileID: 1783302072581697170, guid: 97ecc28ceb35b654a92e2dbd1eee1086, type: 3}
       propertyPath: m_ForceAngle
-      value: 50
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1783302072581697170, guid: 97ecc28ceb35b654a92e2dbd1eee1086, type: 3}
+      propertyPath: m_ForceMagnitude
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 7697739962474543801, guid: 97ecc28ceb35b654a92e2dbd1eee1086, type: 3}
       propertyPath: m_Name
@@ -1445,6 +1465,30 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1894932393}
     m_Modifications:
+    - target: {fileID: 47032127179226247, guid: 97ecc28ceb35b654a92e2dbd1eee1086, type: 3}
+      propertyPath: a
+      value: 0.36
+      objectReference: {fileID: 0}
+    - target: {fileID: 47032127179226247, guid: 97ecc28ceb35b654a92e2dbd1eee1086, type: 3}
+      propertyPath: b
+      value: 0.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 47032127179226247, guid: 97ecc28ceb35b654a92e2dbd1eee1086, type: 3}
+      propertyPath: c
+      value: -0.08
+      objectReference: {fileID: 0}
+    - target: {fileID: 47032127179226247, guid: 97ecc28ceb35b654a92e2dbd1eee1086, type: 3}
+      propertyPath: maxForceMagnitude
+      value: 18
+      objectReference: {fileID: 0}
+    - target: {fileID: 1783302072581697170, guid: 97ecc28ceb35b654a92e2dbd1eee1086, type: 3}
+      propertyPath: m_ForceAngle
+      value: 75
+      objectReference: {fileID: 0}
+    - target: {fileID: 1783302072581697170, guid: 97ecc28ceb35b654a92e2dbd1eee1086, type: 3}
+      propertyPath: m_ForceMagnitude
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 7697739962474543801, guid: 97ecc28ceb35b654a92e2dbd1eee1086, type: 3}
       propertyPath: m_Name
       value: Fan (1)
