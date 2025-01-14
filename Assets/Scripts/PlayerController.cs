@@ -10,7 +10,7 @@ public class PlayerController : MonoBehaviour
     Animator ZhuanAnimator;
     AreaEffector2D areaEffector2D;
     private float minForceMagnitude;
-    private float maxForceMagnitude ;
+    private float maxForceMagnitude;
     [SerializeField] private float minAnimationSpeed = 0.5f;
     [SerializeField] private float maxAnimationSpeed = 2.5f;
     private float width;
@@ -135,7 +135,7 @@ public class PlayerController : MonoBehaviour
                     AudioManager.Instance.PlaySfx("tap_fan");
                     ImageBackGround.SetActive(false);
                     isOpen = true;
-                    
+
                 }
                 else
                 {
@@ -147,7 +147,7 @@ public class PlayerController : MonoBehaviour
                     //ZhuanAnimator.speed = minAnimationSpeed;
                     ImageBackGround.SetActive(false);
                     isOpen = false;
-                   
+
                 }
             }
 
@@ -163,6 +163,7 @@ public class PlayerController : MonoBehaviour
 
             if (GetComponent<Collider2D>().OverlapPoint(touch0Position) && GetComponent<Collider2D>().OverlapPoint(touch1Position))
             {
+                ImageBackGround.SetActive(true);
                 if (touch0.phase == TouchPhase.Moved || touch1.phase == TouchPhase.Moved)
                 {
                     float previousDistance = (touch0.position - touch0.deltaPosition).magnitude - (touch1.position - touch1.deltaPosition).magnitude;
@@ -185,12 +186,12 @@ public class PlayerController : MonoBehaviour
             }
             else
             {
-                ImageBackGround.SetActive(false); 
+                ImageBackGround.SetActive(false);
             }
         }
         else
         {
-            ImageBackGround.SetActive(false); 
+            ImageBackGround.SetActive(false);
         }
     }
 }

@@ -3310,6 +3310,10 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3433526067459113898, guid: bef8baed275b65f4398fc86f73dd60a4, type: 3}
+      propertyPath: level
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3433526067459113898, guid: bef8baed275b65f4398fc86f73dd60a4, type: 3}
       propertyPath: EndPoint
       value: 
       objectReference: {fileID: 800160709}
