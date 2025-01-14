@@ -515,6 +515,10 @@ PrefabInstance:
       value: 0.1
       objectReference: {fileID: 0}
     - target: {fileID: 47032127179226247, guid: 97ecc28ceb35b654a92e2dbd1eee1086, type: 3}
+      propertyPath: ImageBackGround
+      value: 
+      objectReference: {fileID: 8081430630857161332}
+    - target: {fileID: 47032127179226247, guid: 97ecc28ceb35b654a92e2dbd1eee1086, type: 3}
       propertyPath: WindEffectImage
       value: 
       objectReference: {fileID: 8081430630857161330}
@@ -1414,6 +1418,10 @@ PrefabInstance:
       propertyPath: c
       value: -0.08
       objectReference: {fileID: 0}
+    - target: {fileID: 47032127179226247, guid: 97ecc28ceb35b654a92e2dbd1eee1086, type: 3}
+      propertyPath: ImageBackGround
+      value: 
+      objectReference: {fileID: 8081430630857161331}
     - target: {fileID: 47032127179226247, guid: 97ecc28ceb35b654a92e2dbd1eee1086, type: 3}
       propertyPath: WindEffectImage
       value: 
@@ -3110,6 +3118,16 @@ PrefabInstance:
 --- !u!1 &8081430630857161330 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 67283362857677567, guid: bef8baed275b65f4398fc86f73dd60a4, type: 3}
+  m_PrefabInstance: {fileID: 8081430630857161329}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &8081430630857161331 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7470950766397066677, guid: bef8baed275b65f4398fc86f73dd60a4, type: 3}
+  m_PrefabInstance: {fileID: 8081430630857161329}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &8081430630857161332 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1709393562232358438, guid: bef8baed275b65f4398fc86f73dd60a4, type: 3}
   m_PrefabInstance: {fileID: 8081430630857161329}
   m_PrefabAsset: {fileID: 0}
 --- !u!4 &8485793482816252692 stripped

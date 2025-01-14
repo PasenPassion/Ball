@@ -17,7 +17,7 @@ public class PlayerController : MonoBehaviour
     private float height;
     private Collider2D ButtonCollider;
     Image WindEffectImage;
-    GameObject ImageBackGround;
+    public GameObject ImageBackGround;
     LayerMask mask;
     bool isOpen;
     [SerializeField] private float a;
@@ -29,7 +29,7 @@ public class PlayerController : MonoBehaviour
         WindEffect = transform.Find("WindEffect").gameObject;
         ZhuanAnimator = transform.Find("Zhuan").GetComponent<Animator>();
         areaEffector2D = WindEffect.GetComponent<AreaEffector2D>();
-        ImageBackGround = GameObject.Find("RankSystem/Rank/FanRange");
+        //ImageBackGround = GameObject.Find("RankSystem/Rank/FanRange");
         WindEffectImage = ImageBackGround.transform.Find("Image").GetComponent<Image>();
         ZhuanAnimator.speed = minAnimationSpeed;
         ImageBackGround.SetActive(false);
