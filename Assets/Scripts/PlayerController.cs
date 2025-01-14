@@ -1,6 +1,6 @@
 using System.Collections.Generic;
-using System.Data;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class PlayerController : MonoBehaviour
 {
@@ -10,13 +10,14 @@ public class PlayerController : MonoBehaviour
     Animator ZhuanAnimator;
     AreaEffector2D areaEffector2D;
     private float minForceMagnitude;
-    [SerializeField] private float maxForceMagnitude = 18f;
-    [SerializeField] private float minAnimationSpeed = 1f;
-    [SerializeField] private float maxAnimationSpeed = 2f;
+    private float maxForceMagnitude ;
+    [SerializeField] private float minAnimationSpeed = 0.5f;
+    [SerializeField] private float maxAnimationSpeed = 2.5f;
     private float width;
     private float height;
     private Collider2D ButtonCollider;
-
+    Image WindEffectImage;
+    GameObject ImageBackGround;
     LayerMask mask;
     bool isOpen;
     [SerializeField] private float a;
@@ -28,14 +29,16 @@ public class PlayerController : MonoBehaviour
         WindEffect = transform.Find("WindEffect").gameObject;
         ZhuanAnimator = transform.Find("Zhuan").GetComponent<Animator>();
         areaEffector2D = WindEffect.GetComponent<AreaEffector2D>();
-
+        ImageBackGround = GameObject.Find("RankSystem/Rank/FanRange");
+        WindEffectImage = ImageBackGround.transform.Find("Image").GetComponent<Image>();
         ZhuanAnimator.speed = minAnimationSpeed;
-
+        ImageBackGround.SetActive(false);
         ButtonCollider = transform.Find("Button").GetComponent<Collider2D>();
         width = transform.Find("Body").GetComponent<SpriteRenderer>().bounds.size.x / 2;
         height = transform.Find("Body").GetComponent<SpriteRenderer>().bounds.size.y / 2;
         mask = LayerMask.GetMask("Ball", "Tile");
         minForceMagnitude = areaEffector2D.forceMagnitude;
+        maxForceMagnitude = minForceMagnitude + 10;
     }
     Vector2 Rotate(Vector2 dir)
     {
@@ -130,9 +133,9 @@ public class PlayerController : MonoBehaviour
                 {
                     ZhuanAnimator.SetBool("isPoke", true);
                     AudioManager.Instance.PlaySfx("tap_fan");
-
+                    ImageBackGround.SetActive(false);
                     isOpen = true;
-                    Debug.Log(isOpen);
+                    
                 }
                 else
                 {
@@ -140,10 +143,11 @@ public class PlayerController : MonoBehaviour
                     WindEffect.SetActive(false);
                     AudioManager.Instance.PlaySfx("tap_fan");
 
-                    areaEffector2D.forceMagnitude = minForceMagnitude;
-                    ZhuanAnimator.speed = minAnimationSpeed;
+                    //areaEffector2D.forceMagnitude = minForceMagnitude;
+                    //ZhuanAnimator.speed = minAnimationSpeed;
+                    ImageBackGround.SetActive(false);
                     isOpen = false;
-                    Debug.Log(isOpen);
+                   
                 }
             }
 
@@ -157,7 +161,6 @@ public class PlayerController : MonoBehaviour
             Vector3 touch0Position = Camera.main.ScreenToWorldPoint(new Vector3(touch0.position.x, touch0.position.y, Camera.main.nearClipPlane));
             Vector3 touch1Position = Camera.main.ScreenToWorldPoint(new Vector3(touch1.position.x, touch1.position.y, Camera.main.nearClipPlane));
 
-            // Check if both touches are within the collider  
             if (GetComponent<Collider2D>().OverlapPoint(touch0Position) && GetComponent<Collider2D>().OverlapPoint(touch1Position))
             {
                 if (touch0.phase == TouchPhase.Moved || touch1.phase == TouchPhase.Moved)
@@ -176,10 +179,18 @@ public class PlayerController : MonoBehaviour
                     }
 
                     ZhuanAnimator.speed = MapForceToSpeed(areaEffector2D.forceMagnitude);
-
+                    WindEffectImage.fillAmount = Mathf.InverseLerp(minForceMagnitude, maxForceMagnitude, areaEffector2D.forceMagnitude);
                     Debug.Log("当前力大小: " + areaEffector2D.forceMagnitude + ", 当前动画速度: " + ZhuanAnimator.speed);
                 }
             }
+            else
+            {
+                ImageBackGround.SetActive(false); 
+            }
+        }
+        else
+        {
+            ImageBackGround.SetActive(false); 
         }
     }
 }

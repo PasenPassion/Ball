@@ -398,24 +398,12 @@ PrefabInstance:
     m_TransformParent: {fileID: 1894932393}
     m_Modifications:
     - target: {fileID: 47032127179226247, guid: 97ecc28ceb35b654a92e2dbd1eee1086, type: 3}
-      propertyPath: a
-      value: 0.24
-      objectReference: {fileID: 0}
-    - target: {fileID: 47032127179226247, guid: 97ecc28ceb35b654a92e2dbd1eee1086, type: 3}
-      propertyPath: b
-      value: 0.32
-      objectReference: {fileID: 0}
-    - target: {fileID: 47032127179226247, guid: 97ecc28ceb35b654a92e2dbd1eee1086, type: 3}
-      propertyPath: c
-      value: -0.12
-      objectReference: {fileID: 0}
+      propertyPath: WindEffectImage
+      value: 
+      objectReference: {fileID: 1879394859}
     - target: {fileID: 47032127179226247, guid: 97ecc28ceb35b654a92e2dbd1eee1086, type: 3}
       propertyPath: maxForceMagnitude
       value: 18
-      objectReference: {fileID: 0}
-    - target: {fileID: 47032127179226247, guid: 97ecc28ceb35b654a92e2dbd1eee1086, type: 3}
-      propertyPath: minAnimationSpeed
-      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1783302072581697170, guid: 97ecc28ceb35b654a92e2dbd1eee1086, type: 3}
       propertyPath: m_ForceAngle
@@ -1586,6 +1574,10 @@ PrefabInstance:
       value: 0.32
       objectReference: {fileID: 0}
     - target: {fileID: 47032127179226247, guid: 97ecc28ceb35b654a92e2dbd1eee1086, type: 3}
+      propertyPath: WindEffectImage
+      value: 
+      objectReference: {fileID: 1879394859}
+    - target: {fileID: 47032127179226247, guid: 97ecc28ceb35b654a92e2dbd1eee1086, type: 3}
       propertyPath: maxForceMagnitude
       value: 18
       objectReference: {fileID: 0}
@@ -2454,6 +2446,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 2622100946048888864, guid: 7c3e9c3a54796694ca295552d7f54e00, type: 3}
   m_PrefabInstance: {fileID: 1835599811}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1879394859 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 67283362857677567, guid: bef8baed275b65f4398fc86f73dd60a4, type: 3}
+  m_PrefabInstance: {fileID: 8081430630857161329}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1894932392
 GameObject:
   m_ObjectHideFlags: 0
@@ -3264,6 +3261,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 67283362857677567, guid: bef8baed275b65f4398fc86f73dd60a4, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2232320204315204987, guid: bef8baed275b65f4398fc86f73dd60a4, type: 3}
       propertyPath: m_Camera
       value: 

@@ -468,7 +468,7 @@ BoxCollider2D:
   m_IsTrigger: 1
   m_UsedByEffector: 0
   m_UsedByComposite: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: 0.0022835732, y: 0.112479925}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -479,7 +479,7 @@ BoxCollider2D:
     adaptiveTiling: 0
   m_AutoTiling: 0
   serializedVersion: 2
-  m_Size: {x: 4.1083765, y: 5.0923214}
+  m_Size: {x: 6.307744, y: 6.95966}
   m_EdgeRadius: 0
 --- !u!114 &47032127179226247
 MonoBehaviour:
@@ -493,13 +493,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b852589f68fc54f4b8f5aa3e8fa58417, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  minForceMagnitude: 12
-  maxForceMagnitude: 22
   minAnimationSpeed: 1
   maxAnimationSpeed: 2
-  a: 0
-  b: 0
-  c: 0
+  WindEffectImage: {fileID: 0}
+  a: 0.24
+  b: 0.32
+  c: -0.12
 --- !u!114 &6348462451748493037
 MonoBehaviour:
   m_ObjectHideFlags: 0

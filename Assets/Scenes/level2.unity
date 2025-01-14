@@ -371,6 +371,10 @@ PrefabInstance:
       value: 0.12
       objectReference: {fileID: 0}
     - target: {fileID: 47032127179226247, guid: 97ecc28ceb35b654a92e2dbd1eee1086, type: 3}
+      propertyPath: WindEffectImage
+      value: 
+      objectReference: {fileID: 8081430630857161330}
+    - target: {fileID: 47032127179226247, guid: 97ecc28ceb35b654a92e2dbd1eee1086, type: 3}
       propertyPath: maxForceMagnitude
       value: 18
       objectReference: {fileID: 0}
@@ -1561,6 +1565,10 @@ PrefabInstance:
       propertyPath: b
       value: 0.36
       objectReference: {fileID: 0}
+    - target: {fileID: 47032127179226247, guid: 97ecc28ceb35b654a92e2dbd1eee1086, type: 3}
+      propertyPath: WindEffectImage
+      value: 
+      objectReference: {fileID: 8081430630857161330}
     - target: {fileID: 47032127179226247, guid: 97ecc28ceb35b654a92e2dbd1eee1086, type: 3}
       propertyPath: maxForceMagnitude
       value: 18
@@ -3210,6 +3218,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: bef8baed275b65f4398fc86f73dd60a4, type: 3}
+--- !u!1 &8081430630857161330 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 67283362857677567, guid: bef8baed275b65f4398fc86f73dd60a4, type: 3}
+  m_PrefabInstance: {fileID: 8081430630857161329}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &8485793482816252692 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 2622100946048888864, guid: 7c3e9c3a54796694ca295552d7f54e00, type: 3}
