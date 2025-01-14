@@ -2952,14 +2952,6 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 3128132760564479788, guid: 1737b4987ae0d554babb89420945a87a, type: 3}
-      propertyPath: m_FlipX
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3128132760564479788, guid: 1737b4987ae0d554babb89420945a87a, type: 3}
-      propertyPath: m_SortingOrder
-      value: 1
-      objectReference: {fileID: 0}
     - target: {fileID: 6029090387832058599, guid: 1737b4987ae0d554babb89420945a87a, type: 3}
       propertyPath: m_Name
       value: Destination
